@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- Small magenta glitch bot -->
+  <path fill="#ff4fc8" d="M15 3h2v3h2v3h-2V7h-2zM7 13h3v-3h12v3h3v2h2v9h-3v2H8v-2H5v-9h2z"/>
+  <path fill="#15152b" d="M9 14h14v2h2v7h-2v2H9v-2H7v-7h2z"/>
+  <path fill="#a62e94" d="M8 15h2v6H8zm14 0h2v6h-2z"/>
+  <path fill="#ff8ade" d="M15 4h2v3h-2zm-6 7h14v2H9z"/>
+  <path fill="#ff67d4" d="M3 16h4v2H3zm22 0h4v2h-4z"/>
+  <path fill="#ffb8ef" d="M4 15h2v1H4zm22 0h2v1h-2z"/>
+  <path fill="#65efff" d="M10 17h4v3h-4zm8 0h4v3h-4z"/>
+  <path fill="#fff4ff" d="M12 17h1v1h-1zm8 0h1v1h-1z"/>
+  <path fill="#c638aa" d="M9 24h14v2H9z"/>
+  <path fill="#13162b" d="M9 26h4v2h-2v2H8v-3h1zm11 0h4v1h1v3h-3v-2h-2z"/>
+  <path fill="#fb62cf" d="M9 27h2v2H9zm12 0h2v2h-2z"/>
+  <path fill="#15172e" d="M12 22h8v1h-8z"/><path fill="#ff85df" d="M13 22h6v1h-6z"/>
+</svg>

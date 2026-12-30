@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- Red warning core winding up a heavy ground slam -->
+  <path fill="#ff345f" d="M6 10h3V6h4v3h10V6h4v4h3v4h2v9h-3v3h-4v2H9v-2H5v-3H3v-9h3z"/>
+  <path fill="#711d48" d="M8 12h16v2h3v8h-3v2H8v-2H5v-8h3z"/><path fill="#31183c" d="M9 14h14v2h2v5h-2v2H9v-2H7v-5h2z"/>
+  <path fill="#ff6b59" d="M8 10h3V7h1v5H8zm13 2V7h1v3h3v2z"/><path fill="#ff5475" d="M2 15h5v2H2zm23 0h5v2h-5z"/><path fill="#ffc0b5" d="M3 14h2v1H3zm26 0h2v1h-2z"/>
+  <path fill="#ff5267" d="M9 17h5v3H9zm9 0h5v3h-5z"/><path fill="#fff0dc" d="M11 17h2v1h-2zm9 0h2v1h-2z"/>
+  <path fill="#ffb12d" d="M15 18h2v4h-2z"/><path fill="#fff18a" d="M15 19h2v2h-2z"/><path fill="#42183f" d="M12 23h8v1h-8z"/><path fill="#ff6985" d="M13 23h6v1h-6z"/>
+  <path fill="#231733" d="M7 25h5v2h-2v3H6v-2H4v-2h3zm13 0h5v2h2v3h-4v-2h-3z"/><path fill="#ff485f" d="M6 27h3v2H6zm15 0h3v2h-3z"/><path fill="#8b294e" d="M11 27h10v1H11z"/>
+  <!-- broad red shockwave and ember pixels -->
+  <path fill="#ff465d" d="M2 29h8v1H2zm20 0h8v1h-8zM1 27h2v1H1zm28 0h2v1h-2z"/><path fill="#ffb42f" d="M4 7h2v2H4zm23 1h2v2h-2zM1 20h3v2H1z"/><path fill="#fff18a" d="M2 18h1v2H2zm28 2h2v2h-2z"/>
+  <path fill="#ff8094" d="M11 4h2v2h-2zm8 0h2v2h-2zM5 25h2v1H5z"/>
+</svg>

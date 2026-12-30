@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- Purple corrupted process bot with a leaking pixel trail -->
+  <path fill="#a344ff" d="M14 2h4v2h-2v3h-2zM8 9h3V7h10v2h3v3h3v11h-3v3H9v-2H6V12h2z"/>
+  <path fill="#20143a" d="M10 13h13v2h2v7h-2v2H9v-2H7v-7h3z"/>
+  <path fill="#6b35c4" d="M10 11h12v2H10zm-2 3h2v6H8zm15 0h2v6h-2z"/>
+  <path fill="#d17cff" d="M15 3h2v3h-2zm-5 6h12v1H10z"/>
+  <path fill="#d44cff" d="M3 15h5v2H3zm21 0h5v2h-5z"/>
+  <path fill="#ff9bfb" d="M4 14h2v1H4zm22 0h2v1h-2z"/>
+  <path fill="#ef7aff" d="M10 16h4v3h-4zm8 0h4v3h-4z"/>
+  <path fill="#fff0ff" d="M12 16h1v1h-1zm8 0h1v1h-1z"/>
+  <path fill="#40206e" d="M9 24h14v2H9z"/>
+  <path fill="#19152e" d="M9 26h4v2h-2v2H8v-3h1zm11 0h4v1h1v3h-3v-2h-2z"/>
+  <path fill="#aa5bff" d="M9 27h2v2H9zm12 0h2v2h-2z"/>
+  <!-- leaking corrupted code -->
+  <path fill="#c84fff" d="M11 26h2v2h-2zm2 2h2v2h-2zm6-2h2v3h-2zm-8 3h2v1h-2z"/>
+  <path fill="#73f5ff" d="M15 28h2v2h-2zm6 2h2v1h-2z"/>
+  <path fill="#fff0ff" d="M25 7h2v2h-2zM5 10h2v2H5z"/>
+</svg>

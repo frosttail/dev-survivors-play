@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- Floating amber dev-room reward shard -->
+  <path fill="#6e321b" d="M14 3h4v2h4v4h3v4h2v4h-2v4h-3v4h-4v3h-4v-3h-4v-4H7v-4H5v-4h2v-4h3V9h4z"/>
+  <path fill="#ff9f18" d="M14 5h4v2h4v4h3v6h-2v4h-3v4h-4v2h-2v-3h-4v-4H8v-4H7v-5h3v-3h4z"/>
+  <path fill="#ffd33f" d="M14 7h4v3h3v4h2v3h-4v4h-4v4h-2v-4h-3v-4H8v-4h3v-3h3z"/>
+  <path fill="#fff4a1" d="M14 8h3v3h-3zm-3 4h3v2h-3zm3 4h3v3h-3z"/>
+  <path fill="#ffb51e" d="M18 10h3v4h-2v3h-3v-3h2z"/>
+  <path fill="#d96b17" d="M18 18h4v3h-3v3h-3v-3h2z"/>
+  <path fill="#fff7c4" d="M12 12h2v2h-2zM15 9h1v2h-1z"/>
+</svg>

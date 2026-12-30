@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <!-- Frosttail, the dev room's neon equipped hero -->
+  <path fill="#10162c" d="M8 9h2V6h3V4h8v2h4v3h2v10h-2v4h-3v2h-2v3h-8v-2h-3v-3H7v-5H5v-6h3z"/>
+  <path fill="#3268b8" d="M10 9V7h4V5h6v2h4v3h2v5h-2v-2h-2v-2h-4v-2h-5v2h-3v3H8v-3h2z"/>
+  <path fill="#6cb9ef" d="M13 7h6v2h-6zm-3 3h3v2h-3zm10-1h3v2h-3z"/>
+  <path fill="#11182c" d="M10 14h2v-2h4v2h4v-2h4v3h2v6h-2v3h-3v2h-8v-2h-3v-3H8v-6h2z"/>
+  <path fill="#f3c2a4" d="M12 15h9v2h2v5h-2v2h-8v-2h-2v-5h1z"/>
+  <path fill="#e58f86" d="M12 21h2v2h-2zm8 0h2v2h-2z"/>
+  <path fill="#251f45" d="M13 17h3v3h-3zm6 0h3v3h-3z"/>
+  <path fill="#43e8ff" d="M12 16h4v1h-4zm7 0h4v1h-4z"/>
+  <path fill="#f7f4ff" d="M15 17h1v1h-1zm6 0h1v1h-1z"/>
+  <path fill="#18213a" d="M16 21h3v2h-3z"/><path fill="#d96b7d" d="M16 22h3v1h-3z"/>
+  <!-- cyan ear cups and cable -->
+  <path fill="#41e9f5" d="M7 13h3v7H7zm17 0h3v7h-3z"/><path fill="#166f99" d="M8 14h2v5H8zm17 0h2v5h-2z"/>
+  <path fill="#11182c" d="M8 21h3v2h3v3h-2v2H9v-2H7v-4h1zm14 0h4v4h-2v3h-3v-2h-2v-2h3z"/>
+  <path fill="#32dceb" d="M10 22h3v2h2v2h-2v1h-2v-2H9v-2h1zm12 0h3v2h-2v2h-2v-2h-2v-1h3z"/>
+  <path fill="#e6faff" d="M11 23h2v1h-2zm11 0h2v1h-2z"/>
+  <!-- laptop shield -->
+  <path fill="#10172c" d="M20 20h8v2h2v5h-2v2h-9v-2h-1v-5h2z"/>
+  <path fill="#3256a3" d="M21 21h6v1h1v4h-1v1h-7v-1h-1v-4h1z"/>
+  <path fill="#51eaff" d="M22 22h4v1h-2v1h-1v1h-2v-1h1v-1h1z"/>
+  <path fill="#dffaff" d="M26 24h1v1h-1z"/><path fill="#79cfff" d="M19 28h9v1h-9z"/>
+  <!-- boots -->
+  <path fill="#f2b359" d="M12 27h3v2h-3zm8 0h3v2h-3z"/>
+</svg>
